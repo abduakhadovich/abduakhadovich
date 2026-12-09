@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Jasurbek%20Norpulatov&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cybersecurity%20Engineer%20%E2%80%A2%20AI%20%26%20Backend%20Developer&descAlignY=58&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Jasurbek%20Norpulatov&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cybersecurity%20Engineer%20%7C%20AI%20and%20Backend%20Developer&descAlignY=58&descSize=16" width="100%" />
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=600&lines=Securing+systems+%F0%9F%9B%A1%EF%B8%8F;Building+AI+voice+agents+%F0%9F%A4%96;Python+%7C+FastAPI+%7C+TypeScript+%7C+React;Based+in+Uzbekistan+%F0%9F%87%BA%F0%9F%87%BF" alt="Typing SVG" /></a>
 
