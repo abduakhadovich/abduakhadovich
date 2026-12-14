@@ -35,7 +35,7 @@
 | Project | Description | Stack |
 |---|---|---|
 | [**AI Voice Sales Agent**](https://github.com/abduakhadovich/ai-voice-sales-agent) | Voice AI agent that calls leads, talks in Uzbek, writes results to amoCRM and hands off to a human operator | Python · FastAPI · LLM · STT/TTS · amoCRM · 3CX |
-| **Digital Vault** | Personal portfolio & project showcase website | TypeScript · React · Vite · Tailwind |
+| [**Digital Vault**](https://github.com/abduakhadovich/jasurbek-digital-vault) | Personal portfolio & project showcase website | TypeScript · React · Vite · Tailwind |
 
 <div align="center">
 
